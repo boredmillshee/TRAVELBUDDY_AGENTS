@@ -1,0 +1,7 @@
+/* =====================================================================
+   TravelBuddy · capa «ajustes» (tarea 24). Va con js/ajustes.js.
+   Tutorial: en el primer paso no hay paso anterior, así que «Anterior» no se ve
+   (en todos los modos). ajustes.js pone [hidden] a #tutPrev cuando main.js lo desactiva.
+   Quitar el <link> de este archivo y el <script> de ajustes.js deja la app como antes.
+   ===================================================================== */
+#tutPrev[hidden]{display:none!important}
